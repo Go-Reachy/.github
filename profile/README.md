@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-    <img alt="reachy. — Everything your car needs. Within reach." src="./banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./reachy-banner-dark.svg">
+    <img alt="reachy. — Everything your car needs. Within reach." src="./reachy-banner-light.svg" width="100%">
   </picture>
 </p>
 
