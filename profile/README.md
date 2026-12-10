@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="reachy. — Everything your car needs. Within reach." src="./reachy-banner-light.svg" width="100%">
+  <img alt="reachy. — Everything your car needs. Within reach." src="https://raw.githubusercontent.com/Go-Reachy/.github/main/profile/reachy-banner-light.svg" width="100%">
 </p>
 
 <p align="center">
